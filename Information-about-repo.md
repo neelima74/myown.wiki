@@ -1,0 +1,1 @@
+This is having a detailed info of Git commands which are covered in session
